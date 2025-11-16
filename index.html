@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Portafolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+      padding: 20px;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 20px;
+      background-color: #1f2937;
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2em;
+      font-style: italic;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #f3f3f3;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      margin: 40px auto;
+      max-width: 800px;
+      padding: 0 20px;
+    }
+
+    section h2 {
+      font-size: 1.8em;
+      margin-bottom: 15px;
+      color: #1f2937;
+    }
+
+    .proyecto {
+      background-color: #fff;
+      border-left: 5px solid #38bdf8;
+      padding: 15px 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    .proyecto h3 {
+      margin-bottom: 5px;
+      color: #111827;
+    }
+
+    .proyecto a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #2563eb;
+      text-decoration: none;
+    }
+
+    .proyecto a:hover {
+      text-decoration: underline;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: bold;
+    }
+
+    input, textarea, button {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #1e40af;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+
+</head>
+<body>
+  <header>
+    <h1>Portafolio</h1>
+    <nav>
+      <ul>
+        <li><a href="#proyectos">Proyectos</a></li>
+<!--    <li><a href="#sobre-mi">Sobre mí</a></li>-->
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="bienvenida">
+    <h2>¡Hola!</h2>
+    <p>Soy Karim, un desarrollador junior. Me apasiona aprender, construir y mejorar cada proyecto que toco. Aquí comparto lo que he ido creando con cariño, lógica y ganas de seguir creciendo.</p>
+  </section>
+
+  <section id="proyectos">
+    <h2>Trabajos como Freelancer</h2>
+
+    <div class="proyecto">
+      <h3>Página Web Dinámica para H&F Protector</h3>
+      <p>Sitio web conectado a base de datos para mostrar servicios y recibir mensajes de contacto.</p>
+            <ul><strong>Tecnologías:</strong></ul>
+        <li>IDE: Visual Studio Code</li>
+        <li>Lenguajes de marcado: HTML, CSS</li>
+        <li>Lenguaje de programación: JavaScript, PHP</li>
+        <li>Lenguaje de Consulta: SQL</li>
+        <li>Base de Datos: <a href="https://www.phpmyadmin.net">phpMyAdmin</a></li>
+        <a href="https://hfprotector.com.pe/">Ver página web</a>
+      </ul>
+    </div>
+
+    <div class="proyecto">
+      <h3>App de Marcación de Asistencias</h3>
+      <p>Aplicativo móvil para H&F Protector que permite a los agentes registrar sus asistencias con geolocalización, y control horario.</p>
+      <ul><strong>Tecnologías:</strong></ul>
+        <li>IDE: Android Studio</li>
+        <li>Lenguaje de programación: Kotlin</li>
+        <li>Base de Datos: Firebase</li>
+        <a href="#">Ver repositorio</a>
+      </ul>
+    </div>
+
+    <h2>Proyectos estudiantiles</h2>
+
+    <div class="proyecto">
+      <h3>Sistema de Inventario</h3>
+      <p>Proyecto grupal de fin de curso que permite registrar productos, controlar stock y filtrar por categorías</p>
+      <ul><strong>Tecnologías:</strong></ul>
+        <li>IDE: Android Studio</li>
+        <li>Lenguaje de programación: Kotlin</li>
+        <li>Base de Datos: Firebase</li>
+        <a href="https://github.com/KaleNoronha/DM1_P_ANDROID">Ver repositorio</a>
+      </ul>
+    </div>
+<!--
+    <div class="proyecto">
+      <h3>Blog Personal</h3>
+      <p>Blog dinámico con panel de administración, publicación de artículos y sistema de comentarios.</p>
+      <p><strong>Tecnologías:</strong> HTML, CSS, JS, PHP</p>
+        <a href="#">Ver repositorio</a>
+    </div>
+  </section>
+-->
+<!--
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Me gusta resolver problemas, aprender cosas nuevas y construir sitios que funcionen bien y se vean profesionales. No soy especialista (todavía), pero sí soy curiosa, comprometida y siempre lista para mejorar. Actualmente desarrollo proyectos reales para H&F Protector y sigo formándome en el instituto.</p>
+  </section>
+-->
+    <section>
+    <h2>Contacto</h2>
+    <p>¿Quieres trabajar conmigo? Escríbeme a <a href="mailto:kiparraguirremeza@gmail.com">kiparraguirremeza@gmail.com</a> o por <a href="https://wa.me/51902187723" target="_blank">WhatsApp</a>.</p>
+  </section>
+  <footer>
+    <p>&copy; 2025 Karim. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
